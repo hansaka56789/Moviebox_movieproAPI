@@ -1,8 +1,8 @@
 {
   "success": true,
   "source": "https://themoviebox.xyz",
-  "generated_at": "2026-12-02T09:43:07.569572+00:00",
-  "total": 25,
+  "generated_at": "2026-12-03T14:05:08.428519+00:00",
+  "total": 27,
   "results": [
     {
       "id": "download-app-view-more-1461d17933",
@@ -203,7 +203,7 @@
       "id": "coming-soon-24900caac7",
       "title": "Coming Soon",
       "image": null,
-      "year": 1981,
+      "year": 2076,
       "page_url": "https://themoviebox.xyz/detail/jagun-jagun-2-war-of-warriors-uZlUXjCLZz7",
       "quality": [
         "360p",
@@ -322,6 +322,32 @@
       "image": null,
       "year": 2026,
       "page_url": "https://themoviebox.xyz/ranking-list/0wUTPW49tG5?id=4771418302981753176&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "2026-new-releases-more-b7b61a37a6",
+      "title": "2026 New Releases More",
+      "image": null,
+      "year": 2026,
+      "page_url": "https://themoviebox.xyz/ranking-list/abh1YyQ3S03?id=2529702013798074864&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "2026-hot-returnings-more-820d681254",
+      "title": "2026 Hot Returnings More",
+      "image": null,
+      "year": 2026,
+      "page_url": "https://themoviebox.xyz/ranking-list/AUlFWpWk4F9?id=8109661952110199232&page_from=more_SUBJECTS_MOVIE",
       "quality": [
         "360p",
         "720p",
