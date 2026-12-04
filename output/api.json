@@ -1,8 +1,8 @@
 {
   "success": true,
   "source": "https://themoviebox.xyz",
-  "generated_at": "2026-12-03T14:05:08.428519+00:00",
-  "total": 27,
+  "generated_at": "2026-12-04T09:22:55.144936+00:00",
+  "total": 26,
   "results": [
     {
       "id": "download-app-view-more-1461d17933",
@@ -203,8 +203,8 @@
       "id": "coming-soon-24900caac7",
       "title": "Coming Soon",
       "image": null,
-      "year": 2076,
-      "page_url": "https://themoviebox.xyz/detail/jagun-jagun-2-war-of-warriors-uZlUXjCLZz7",
+      "year": 2043,
+      "page_url": "https://themoviebox.xyz/detail/gift-QOKQcfCuKD3",
       "quality": [
         "360p",
         "720p",
@@ -252,50 +252,37 @@
       "section": "home"
     },
     {
+      "id": "new-releases-2026-more-6564e9c2c5",
+      "title": "New Releases 2026 More",
+      "image": null,
+      "year": 2026,
+      "page_url": "https://themoviebox.xyz/ranking-list/abh1YyQ3S03?id=2529702013798074864&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "hot-returnings-2026-more-a09cebdc3a",
+      "title": "Hot Returnings 2026 More",
+      "image": null,
+      "year": 2026,
+      "page_url": "https://themoviebox.xyz/ranking-list/AUlFWpWk4F9?id=8109661952110199232&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
       "id": "horror-movies-more-8514a3ded8",
       "title": "Horror Movies More",
       "image": null,
       "year": null,
       "page_url": "https://themoviebox.xyz/ranking-list/O3nXxsxHoga?id=8614980535946986176&page_from=more_SUBJECTS_MOVIE",
-      "quality": [
-        "360p",
-        "720p",
-        "1080p"
-      ],
-      "section": "home"
-    },
-    {
-      "id": "hot-short-tv-more-705e132590",
-      "title": "🔥Hot Short TV More",
-      "image": null,
-      "year": null,
-      "page_url": "https://themoviebox.xyz/ranking-list/OhEcLeugsl9?id=7844144696607102784&page_from=more_SUBJECTS_MOVIE",
-      "quality": [
-        "360p",
-        "720p",
-        "1080p"
-      ],
-      "section": "home"
-    },
-    {
-      "id": "trending-short-drama-more-f73e94c424",
-      "title": "Trending Short Drama More",
-      "image": null,
-      "year": null,
-      "page_url": "https://themoviebox.xyz/ranking-list/OnTDsKDn0w3?id=2951168121995940264&page_from=more_SUBJECTS_MOVIE",
-      "quality": [
-        "360p",
-        "720p",
-        "1080p"
-      ],
-      "section": "home"
-    },
-    {
-      "id": "must-watch-black-shows-more-4a5341d507",
-      "title": "Must-watch Black Shows More",
-      "image": null,
-      "year": null,
-      "page_url": "https://themoviebox.xyz/ranking-list/8Y0h9BbEi8a?id=8505361996374835640&page_from=more_SUBJECTS_MOVIE",
       "quality": [
         "360p",
         "720p",
@@ -330,11 +317,11 @@
       "section": "home"
     },
     {
-      "id": "2026-new-releases-more-b7b61a37a6",
-      "title": "2026 New Releases More",
+      "id": "trending-short-drama-more-f73e94c424",
+      "title": "Trending Short Drama More",
       "image": null,
-      "year": 2026,
-      "page_url": "https://themoviebox.xyz/ranking-list/abh1YyQ3S03?id=2529702013798074864&page_from=more_SUBJECTS_MOVIE",
+      "year": null,
+      "page_url": "https://themoviebox.xyz/ranking-list/OnTDsKDn0w3?id=2951168121995940264&page_from=more_SUBJECTS_MOVIE",
       "quality": [
         "360p",
         "720p",
@@ -343,11 +330,11 @@
       "section": "home"
     },
     {
-      "id": "2026-hot-returnings-more-820d681254",
-      "title": "2026 Hot Returnings More",
+      "id": "must-watch-black-shows-more-4a5341d507",
+      "title": "Must-watch Black Shows More",
       "image": null,
-      "year": 2026,
-      "page_url": "https://themoviebox.xyz/ranking-list/AUlFWpWk4F9?id=8109661952110199232&page_from=more_SUBJECTS_MOVIE",
+      "year": null,
+      "page_url": "https://themoviebox.xyz/ranking-list/8Y0h9BbEi8a?id=8505361996374835640&page_from=more_SUBJECTS_MOVIE",
       "quality": [
         "360p",
         "720p",
