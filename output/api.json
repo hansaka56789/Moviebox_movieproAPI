@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "https://themoviebox.xyz",
-  "generated_at": "2026-12-04T09:22:55.144936+00:00",
+  "generated_at": "2026-12-04T20:03:05.714005+00:00",
   "total": 26,
   "results": [
     {
@@ -109,6 +109,19 @@
       "section": "home"
     },
     {
+      "id": "christmas-movies-2026-more-3b710b6ba0",
+      "title": "🔔🎄Christmas Movies 2026 More",
+      "image": null,
+      "year": 2026,
+      "page_url": "https://themoviebox.xyz/ranking-list/0wUTPW49tG5?id=4771418302981753176&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
       "id": "superhero-series-more-4f211b9261",
       "title": "Superhero Series More",
       "image": null,
@@ -203,7 +216,7 @@
       "id": "coming-soon-24900caac7",
       "title": "Coming Soon",
       "image": null,
-      "year": 2043,
+      "year": 1925,
       "page_url": "https://themoviebox.xyz/detail/gift-QOKQcfCuKD3",
       "quality": [
         "360p",
@@ -296,19 +309,6 @@
       "image": null,
       "year": null,
       "page_url": "https://themoviebox.xyz/ranking-list/uXkgMCFkaTa?id=9139789616411735224&page_from=more_SUBJECTS_MOVIE",
-      "quality": [
-        "360p",
-        "720p",
-        "1080p"
-      ],
-      "section": "home"
-    },
-    {
-      "id": "christmas-movies-2026-more-3b710b6ba0",
-      "title": "🔔🎄Christmas Movies 2026 More",
-      "image": null,
-      "year": 2026,
-      "page_url": "https://themoviebox.xyz/ranking-list/0wUTPW49tG5?id=4771418302981753176&page_from=more_SUBJECTS_MOVIE",
       "quality": [
         "360p",
         "720p",
