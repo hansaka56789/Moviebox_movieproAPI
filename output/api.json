@@ -1,8 +1,8 @@
 {
   "success": true,
   "source": "https://themoviebox.xyz",
-  "generated_at": "2026-12-09T19:38:20.549288+00:00",
-  "total": 26,
+  "generated_at": "2026-12-10T11:58:45.701483+00:00",
+  "total": 34,
   "results": [
     {
       "id": "download-app-view-more-1461d17933",
@@ -200,6 +200,19 @@
       "section": "home"
     },
     {
+      "id": "popular-movie-1fbdd86ac5",
+      "title": "Popular Movie",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/boulevard-english-ihEjIVNGUe1",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
       "id": "k-drama-more-b760526281",
       "title": "K-Drama More",
       "image": null,
@@ -213,11 +226,24 @@
       "section": "home"
     },
     {
+      "id": "nollywood-8bb7b6956f",
+      "title": "Nollywood",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/le-fils-du-milliardaire-a-mis-la-bonne-enceinte-et-la-mise-a-la-porte-kQL6yG4nNH7",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
       "id": "coming-soon-24900caac7",
       "title": "Coming Soon",
       "image": null,
-      "year": 1979,
-      "page_url": "https://themoviebox.xyz/detail/who-the-hell-is-hamish-CBlMOMccRG3",
+      "year": 2043,
+      "page_url": "https://themoviebox.xyz/detail/tantara-kczLUasRiT1",
       "quality": [
         "360p",
         "720p",
@@ -231,6 +257,19 @@
       "image": null,
       "year": null,
       "page_url": "https://themoviebox.xyz/ranking-list/KPAZTvQMPc?id=173752404280836544&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "popular-series-31b16304a2",
+      "title": "Popular Series",
+      "image": null,
+      "year": 2099,
+      "page_url": "https://themoviebox.xyz/detail/campus-drivers-W5KxCPlIXm2",
       "quality": [
         "360p",
         "720p",
@@ -296,6 +335,71 @@
       "image": null,
       "year": null,
       "page_url": "https://themoviebox.xyz/ranking-list/O3nXxsxHoga?id=8614980535946986176&page_from=more_SUBJECTS_MOVIE",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "k-drama-78eb7310a4",
+      "title": "K-Drama",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/100-days-of-deception-Mw4TijbCJX6",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "anime-387e6278d8",
+      "title": "Anime",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/kaiju-no-8-english-mR9Ucjhh7p7",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "romantic-movie-30c26af93e",
+      "title": "Romantic Movie",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/your-fault-london-k8ttUwkRTC4",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "action-movie-8e6b030d03",
+      "title": "Action Movie",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/ghost-soldier-IuMJnDfvJW9",
+      "quality": [
+        "360p",
+        "720p",
+        "1080p"
+      ],
+      "section": "home"
+    },
+    {
+      "id": "c-drama-631410d72e",
+      "title": "C-Drama",
+      "image": null,
+      "year": null,
+      "page_url": "https://themoviebox.xyz/detail/that-untold-stories-o0sXYP379e3",
       "quality": [
         "360p",
         "720p",
