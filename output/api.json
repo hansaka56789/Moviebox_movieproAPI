@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "https://themoviebox.xyz",
-  "generated_at": "2026-12-23T12:51:20.188956+00:00",
+  "generated_at": "2026-12-23T22:23:54.114766+00:00",
   "total": 34,
   "results": [
     {
@@ -9,7 +9,7 @@
       "title": "Download App View more",
       "image": null,
       "year": null,
-      "page_url": null,
+      "page_url": "https://themoviebox.xyz/ios-install",
       "quality": [
         "360p",
         "720p",
